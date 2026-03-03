@@ -3,6 +3,10 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "send:single": "bun run src/send-single.ts",
+    "send:batch": "bun run src/send-batch.ts"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
